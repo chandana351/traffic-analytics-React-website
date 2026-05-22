@@ -19,17 +19,19 @@ import {
 } from "lucide-react";
 import "./styles.css";
 
+const baseUrl = import.meta.env.BASE_URL;
+
 const assets = {
-  logo: "/velofitech-logo.jpg",
-  hero: "/assets/hero-traffic-data-analytics.png",
-  intro: "/assets/intro-traffic-data-analytics.jpg",
-  analytics: "/assets/service-analytics.jpg",
-  collection: "/assets/service-collection.jpg",
-  engineering: "/assets/service-engineering.jpg",
-  safety: "/assets/road-safety.jpg",
-  storyOne: "/assets/story-first-job.jpg",
-  storyTwo: "/assets/story-analytics.jpg",
-  storyThree: "/assets/story-road-safety.jpg",
+  logo: `${baseUrl}velofitech-logo.jpg`,
+  hero: `${baseUrl}assets/hero-traffic-data-analytics.png`,
+  intro: `${baseUrl}assets/intro-traffic-data-analytics.jpg`,
+  analytics: `${baseUrl}assets/service-analytics.jpg`,
+  collection: `${baseUrl}assets/service-collection.jpg`,
+  engineering: `${baseUrl}assets/service-engineering.jpg`,
+  safety: `${baseUrl}assets/road-safety.jpg`,
+  storyOne: `${baseUrl}assets/story-first-job.jpg`,
+  storyTwo: `${baseUrl}assets/story-analytics.jpg`,
+  storyThree: `${baseUrl}assets/story-road-safety.jpg`,
 };
 
 const navItems = ["Solutions", "Products", "Services", "Company"];
@@ -313,7 +315,7 @@ function Stories() {
 
 function Cta() {
   return (
-    <section className="cta">
+    <section className="cta" style={{ "--cta-image": `url(${assets.storyTwo})` }}>
       <div>
         <h2>Transforming Roads for a Safer, Smarter Future.</h2>
         <p>AI-powered traffic analytics can turn raw movement data into practical action for safer, more efficient transport networks.</p>
